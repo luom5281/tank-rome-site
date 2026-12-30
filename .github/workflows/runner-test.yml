@@ -6,6 +6,8 @@ on:
   workflow_dispatch:
 jobs:
   ping:
-    runs-on: self-hosted
+    runs-on:
+      group: Default
+      labels: self-hosted
     steps:
       - run: Write-Output 'RUNNER_OK'
